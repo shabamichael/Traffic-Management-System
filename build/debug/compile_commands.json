@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/workspaces/Traffic Management System/build/debug",
+  "command": "/usr/bin/c++ -I\"/workspaces/Traffic Management System/.devcontainer/lib/include\" -g -o CMakeFiles/traffic_management_system.dir/.devcontainer/src/main.cpp.o -c \"/workspaces/Traffic Management System/.devcontainer/src/main.cpp\"",
+  "file": "/workspaces/Traffic Management System/.devcontainer/src/main.cpp",
+  "output": "CMakeFiles/traffic_management_system.dir/.devcontainer/src/main.cpp.o"
+},
+{
+  "directory": "/workspaces/Traffic Management System/build/debug",
+  "command": "/usr/bin/c++ -I\"/workspaces/Traffic Management System/.devcontainer/lib/include\" -g -o CMakeFiles/traffic_management_system.dir/.devcontainer/src/lightColor.cpp.o -c \"/workspaces/Traffic Management System/.devcontainer/src/lightColor.cpp\"",
+  "file": "/workspaces/Traffic Management System/.devcontainer/src/lightColor.cpp",
+  "output": "CMakeFiles/traffic_management_system.dir/.devcontainer/src/lightColor.cpp.o"
+}
+]

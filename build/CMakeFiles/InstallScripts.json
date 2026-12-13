@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/homelab/Dev/C++/Traffic Management System/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
