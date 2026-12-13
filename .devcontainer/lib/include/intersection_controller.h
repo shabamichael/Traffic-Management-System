@@ -3,7 +3,6 @@
 #include <atomic>
 #include <chrono>
 #include <condition_variable>
-#include <iostream>
 #include <mutex>
 #include <string>
 #include <thread>
@@ -26,8 +25,9 @@ private:
   const std::chrono::seconds greenDuration{5};
   const std::chrono::seconds yellowDuration{2};
 
-  void  logState(const std::string& note = "");
-  
+  void logState(const std::string &note = "");
 
-  
+  // Sleeps for `duration` unless interrupted by stop() or emergency toggle
+  bool waitInterruptible(std::unique_lock<std::mutex> &lock,
+                         std::chrono::seconds duration);
   };
