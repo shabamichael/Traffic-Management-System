@@ -16,3 +16,6 @@ void IntersectionController::logState(const std::string& note) {
 std::cout <<'\n';
   
 }
+
+// Sleeps for `duration` unless interrupted by stop() or emergency toggle
+bool
