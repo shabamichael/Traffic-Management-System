@@ -11,6 +11,7 @@
             "traffic-management-system-devcontainer:latest"
         ]
     },
+    "shutdownAction": "stopContainer",
 
     "mounts": [
         "source=Traffic_Management_System_vol,target=/mnt/Traffic_Management_System_vol,type=volume"
@@ -64,7 +65,6 @@
                 "cmake.buildDirectory": "${workspaceFolder}/build/debug",
                 "cmake.generator": "Ninja",
                 "cmake.ctest.defaultConfig": "Debug",
-
                 "C_Cpp.intelliSenseEngine": "disabled"
             }
         }
