@@ -1,0 +1,5 @@
+if(EXISTS "/workspaces/Traffic Management System/build/tests/.devcontainer/tests/traffic_tests[1]_tests.cmake")
+  include("/workspaces/Traffic Management System/build/tests/.devcontainer/tests/traffic_tests[1]_tests.cmake")
+else()
+  add_test(traffic_tests_NOT_BUILT traffic_tests_NOT_BUILT)
+endif()

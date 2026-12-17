@@ -1,0 +1,7 @@
+# ninja log v5
+91	1164	1797478517113651600	.devcontainer/tests/CMakeFiles/traffic_tests.dir/__/src/signal_color.cpp.o	f0a699747c50dc86
+83	2662	1797478519837631100	.devcontainer/tests/CMakeFiles/traffic_tests.dir/__/src/intersection_controller.cpp.o	2de629736566f33a
+78	4293	1797478521416620300	.devcontainer/tests/CMakeFiles/traffic_tests.dir/IntersectionControllerTest.cpp.o	3b753a329dbc0762
+4407	6342	1797478523405124000	.devcontainer/tests/traffic_tests	21bc9cf808e86c96
+4407	6342	1797478523405124000	.devcontainer/tests/traffic_tests[1]_tests.cmake	21bc9cf808e86c96
+4407	6342	1797478523405124000	/workspaces/Traffic Management System/build/tests/.devcontainer/tests/traffic_tests[1]_tests.cmake	21bc9cf808e86c96

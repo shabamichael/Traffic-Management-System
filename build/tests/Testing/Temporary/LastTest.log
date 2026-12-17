@@ -1,0 +1,111 @@
+Start testing: Dec 17 03:35 UTC
+----------------------------------------------------------
+1/4 Testing: IntersectionControllerTest.StartAndStop
+1/4 Test: IntersectionControllerTest.StartAndStop
+Command: "/workspaces/Traffic Management System/build/tests/.devcontainer/tests/traffic_tests" "--gtest_filter=IntersectionControllerTest.StartAndStop" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/Traffic Management System/build/tests/.devcontainer/tests
+"IntersectionControllerTest.StartAndStop" start time: Dec 17 03:35 UTC
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = IntersectionControllerTest.StartAndStop
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IntersectionControllerTest
+[ RUN      ] IntersectionControllerTest.StartAndStop
+[       OK ] IntersectionControllerTest.StartAndStop (0 ms)
+[----------] 1 test from IntersectionControllerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"IntersectionControllerTest.StartAndStop" end time: Dec 17 03:35 UTC
+"IntersectionControllerTest.StartAndStop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: IntersectionControllerTest.RepeatedStartIsSafe
+2/4 Test: IntersectionControllerTest.RepeatedStartIsSafe
+Command: "/workspaces/Traffic Management System/build/tests/.devcontainer/tests/traffic_tests" "--gtest_filter=IntersectionControllerTest.RepeatedStartIsSafe" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/Traffic Management System/build/tests/.devcontainer/tests
+"IntersectionControllerTest.RepeatedStartIsSafe" start time: Dec 17 03:35 UTC
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = IntersectionControllerTest.RepeatedStartIsSafe
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IntersectionControllerTest
+[ RUN      ] IntersectionControllerTest.RepeatedStartIsSafe
+[       OK ] IntersectionControllerTest.RepeatedStartIsSafe (0 ms)
+[----------] 1 test from IntersectionControllerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"IntersectionControllerTest.RepeatedStartIsSafe" end time: Dec 17 03:35 UTC
+"IntersectionControllerTest.RepeatedStartIsSafe" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: IntersectionControllerTest.EmergencyToggleAndStop
+3/4 Test: IntersectionControllerTest.EmergencyToggleAndStop
+Command: "/workspaces/Traffic Management System/build/tests/.devcontainer/tests/traffic_tests" "--gtest_filter=IntersectionControllerTest.EmergencyToggleAndStop" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/Traffic Management System/build/tests/.devcontainer/tests
+"IntersectionControllerTest.EmergencyToggleAndStop" start time: Dec 17 03:35 UTC
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = IntersectionControllerTest.EmergencyToggleAndStop
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IntersectionControllerTest
+[ RUN      ] IntersectionControllerTest.EmergencyToggleAndStop
+[       OK ] IntersectionControllerTest.EmergencyToggleAndStop (0 ms)
+[----------] 1 test from IntersectionControllerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"IntersectionControllerTest.EmergencyToggleAndStop" end time: Dec 17 03:35 UTC
+"IntersectionControllerTest.EmergencyToggleAndStop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: IntersectionControllerTest.DestructorStopsController
+4/4 Test: IntersectionControllerTest.DestructorStopsController
+Command: "/workspaces/Traffic Management System/build/tests/.devcontainer/tests/traffic_tests" "--gtest_filter=IntersectionControllerTest.DestructorStopsController" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/Traffic Management System/build/tests/.devcontainer/tests
+"IntersectionControllerTest.DestructorStopsController" start time: Dec 17 03:35 UTC
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = IntersectionControllerTest.DestructorStopsController
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IntersectionControllerTest
+[ RUN      ] IntersectionControllerTest.DestructorStopsController
+[       OK ] IntersectionControllerTest.DestructorStopsController (0 ms)
+[----------] 1 test from IntersectionControllerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"IntersectionControllerTest.DestructorStopsController" end time: Dec 17 03:35 UTC
+"IntersectionControllerTest.DestructorStopsController" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 03:35 UTC
