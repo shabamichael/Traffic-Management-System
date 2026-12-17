@@ -7,7 +7,8 @@ project(TrafficManagementSystem
 
 add_executable(traffic_management_system
     .devcontainer/src/main.cpp
-    .devcontainer/src/lightColor.cpp
+    .devcontainer/src/signal_color.cpp
+    .devcontainer/src/intersection_controller.cpp
 )
 
 # C++ standard

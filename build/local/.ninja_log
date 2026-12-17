@@ -1,0 +1,5 @@
+# ninja log v5
+63	1125	1797471439418912600	CMakeFiles/traffic_management_system.dir/.devcontainer/src/signal_color.cpp.o	24c7bbd5e7431581
+57	3409	1797471441627785200	CMakeFiles/traffic_management_system.dir/.devcontainer/src/main.cpp.o	74c5934b688b8048
+69	3731	1797471441935777200	CMakeFiles/traffic_management_system.dir/.devcontainer/src/intersection_controller.cpp.o	271741809e22b13e
+3749	4350	1797471442543365900	traffic_management_system	cf8e4973215db2af

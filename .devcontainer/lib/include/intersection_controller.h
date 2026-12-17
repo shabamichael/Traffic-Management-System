@@ -15,7 +15,7 @@ private:
 
 // Prevent data race when accessing the  running variable through atomic operations
   std::atomic<bool> running{false}; // provides atomic (indivisible and thread-safe) operations.
-  std::atomic<bool> emergencyOverride{false};
+  std::atomic<bool> emergencyMode{false};
   std::thread workerThread;
 
   std::mutex mtx;
@@ -30,4 +30,15 @@ private:
   // Sleeps for `duration` unless interrupted by stop() or emergency toggle
   bool waitInterruptible(std::unique_lock<std::mutex> &lock,
                          std::chrono::seconds duration);
-  };
+
+  void controlLoop();
+
+public:
+  ~IntersectionController();
+
+  void start();
+
+  void stop();
+
+  void toggleEmergency();
+};
