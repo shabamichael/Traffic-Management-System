@@ -1,0 +1,3 @@
+/workspaces/Traffic Management System/build/local/CMakeFiles/traffic_management_system.dir
+/workspaces/Traffic Management System/build/local/CMakeFiles/edit_cache.dir
+/workspaces/Traffic Management System/build/local/CMakeFiles/rebuild_cache.dir
