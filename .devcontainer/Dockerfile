@@ -9,6 +9,7 @@ USER root
 RUN apt-get update && apt-get install -y \
     clang-format \
     clangd \
+    libgtest-dev \
     sqlite3 \
     libsqlite3-dev \
     ninja-build \

@@ -1,0 +1,8 @@
+/workspaces/Traffic Management System/build/linux/CMakeFiles/traffic_management_system.dir
+/workspaces/Traffic Management System/build/linux/CMakeFiles/test.dir
+/workspaces/Traffic Management System/build/linux/CMakeFiles/edit_cache.dir
+/workspaces/Traffic Management System/build/linux/CMakeFiles/rebuild_cache.dir
+/workspaces/Traffic Management System/build/linux/.devcontainer/tests/CMakeFiles/traffic_tests.dir
+/workspaces/Traffic Management System/build/linux/.devcontainer/tests/CMakeFiles/test.dir
+/workspaces/Traffic Management System/build/linux/.devcontainer/tests/CMakeFiles/edit_cache.dir
+/workspaces/Traffic Management System/build/linux/.devcontainer/tests/CMakeFiles/rebuild_cache.dir

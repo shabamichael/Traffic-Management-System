@@ -1,0 +1,5 @@
+IntersectionControllerTest.StartAndStop 1 0.0175944
+IntersectionControllerTest.RepeatedStartIsSafe 1 0.0189812
+IntersectionControllerTest.EmergencyToggleAndStop 1 0.0190871
+IntersectionControllerTest.DestructorStopsController 1 0.0177666
+---

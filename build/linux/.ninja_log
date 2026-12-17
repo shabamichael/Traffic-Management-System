@@ -1,0 +1,11 @@
+# ninja log v5
+133	1258	1797479870643614700	.devcontainer/tests/CMakeFiles/traffic_tests.dir/__/src/signal_color.cpp.o	805522e1e5ea737
+105	1485	1797479870669345900	CMakeFiles/traffic_management_system.dir/.devcontainer/src/signal_color.cpp.o	24c7bbd5e7431581
+6196	8152	1797479877255474900	.devcontainer/tests/traffic_tests	e30de559cb89c2f7
+99	3812	1797479873088854200	CMakeFiles/traffic_management_system.dir/.devcontainer/src/main.cpp.o	74c5934b688b8048
+124	4160	1797479873415336400	.devcontainer/tests/CMakeFiles/traffic_tests.dir/__/src/intersection_controller.cpp.o	d7d5aaba8fb88313
+111	4216	1797479873474881600	CMakeFiles/traffic_management_system.dir/.devcontainer/src/intersection_controller.cpp.o	271741809e22b13e
+4237	5016	1797479874252709000	traffic_management_system	cf8e4973215db2af
+117	6055	1797479875231871800	.devcontainer/tests/CMakeFiles/traffic_tests.dir/IntersectionControllerTest.cpp.o	93f0d86986304312
+6196	8152	1797479877255474900	.devcontainer/tests/traffic_tests[1]_tests.cmake	e30de559cb89c2f7
+6196	8152	1797479877255474900	/workspaces/Traffic Management System/build/linux/.devcontainer/tests/traffic_tests[1]_tests.cmake	e30de559cb89c2f7

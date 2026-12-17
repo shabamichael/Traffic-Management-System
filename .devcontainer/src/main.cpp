@@ -14,7 +14,7 @@ int main()
     if (command == 'e' || command == 'E') {
       intersection.toggleEmergency();
     } else if (command == 'q' || command == 'Q') {
-      std::cout << "Shutting sown system...\n";
+      std::cout << "Shutting down system...\n";
       intersection.stop();
       break;
     }

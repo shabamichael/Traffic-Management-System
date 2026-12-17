@@ -2,6 +2,7 @@ cmake_minimum_required(VERSION 3.20)
 
 project(TrafficManagementSystem 
     VERSION 1.0 
+    DESCRIPTION "Multithreaded Traffic Intersection Controller"
     LANGUAGES CXX
 )
 
@@ -34,6 +35,8 @@ target_link_libraries(traffic_management_system
 
 # Find system threading library
 set(THREADS_PREFER_PTHREAD_FLAG TRUE)
+
+# Threading support
 find_package(Threads REQUIRED)
 
 # Compiler warnings
@@ -43,3 +46,6 @@ target_compile_options(traffic_management_system
     -Wextra
     -Wpedantic
 )
+
+enable_testing()
+add_subdirectory(.devcontainer/tests)
